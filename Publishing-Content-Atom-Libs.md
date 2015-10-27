@@ -13,3 +13,9 @@ To publish to npm you will need an account. Create one at http://npmjs.com and t
 At that point you should be able to run `npm publish` to publish to https://www.npmjs.com/package/guardian-contentatom.
 
 See https://docs.npmjs.com/getting-started/publishing-npm-packages for more info.
+
+# Java / Scala
+
+The Java library is built using SBT in the root project and then publishing to the Maven repository using the normal process.
+
+To build the scala library, enter the `scala` SBT project (`project scala`) and then use `+` in front of the normal building and publishing commands to make sure you cross compile the library for the different Scala versions.
