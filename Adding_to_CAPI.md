@@ -28,3 +28,12 @@ independantly. For the most part this works well enough for content atoms, as it
 shouldn't cause problems to have, for example, Porter able to index your content
 atom type, before Concerige is actually able to serve it (unknown atom types are
 just excluded from the returned list).
+
+In this document we will list the changes that you will need to make to each
+CAPI component to support your new content atom.
+
+### Elastic Search
+
+### Porter
+
+### Concierge
